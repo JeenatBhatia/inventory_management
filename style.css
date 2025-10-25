@@ -1,0 +1,72 @@
+/* style.css - Beautiful Inventory Dashboard */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.inventory-app {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+input, button {
+    padding: 12px;
+    margin: 10px 0;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    background: #6C63FF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #574fd6;
+}
+
+#productResult {
+    margin-top: 20px;
+    text-align: left;
+}
+
+#productResult p {
+    font-size: 16px;
+    margin: 6px 0;
+}
+
+#productResult h2 {
+    text-align: center;
+    color: #6C63FF;
+    margin-bottom: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Low stock highlight */
+.low-stock {
+    color: red;
+    font-weight: bold;
+}
